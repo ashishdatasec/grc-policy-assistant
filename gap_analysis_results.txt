@@ -1,0 +1,36 @@
+TOPIC: password and authentication requirements
+GAP FOUND: Yes
+
+DETAILS: The regulation mandates that passwords or PINs protecting corporate data on personal devices must be a "minimum of eight characters", whereas the company policy allows a weaker threshold of "at least six characters". Additionally, the regulation requires that "multi-factor authentication must be enabled for access to any system containing personal data," which is completely unaddressed in the company policy. Consequently, the company policy fails to meet the regulatory standards for both minimum password length and multi-factor authentication.
+
+================================================================================
+
+TOPIC: remote wipe and consent
+GAP FOUND: Yes
+
+DETAILS: The Regulation under Rule 1 ("Explicit Consent for Remote Wipe") mandates that organisations obtain "documented, explicit consent from employees prior to enabling remote wipe capability" and requires that this consent "be renewed annually." In contrast, the Company Policy simply asserts that "[t]he employee’s device may be remotely wiped" under certain conditions, completely omitting any requirement for employee consent. Consequently, the policy fails to incorporate both the mandatory explicit consent process and the required annual renewal obligation.
+
+================================================================================
+
+TOPIC: data breach notification timeline
+GAP FOUND: Yes
+
+DETAILS: The regulation mandates that organisations "notify affected data principals and the relevant supervisory authority within 72 hours of becoming aware of the incident" and set an internal employee reporting timeline that "must not exceed 24 hours from the time of loss." Because the company policy text is entirely absent, it fails to specify any reporting or notification timelines whatsoever. Consequently, the policy fails to meet both the mandatory 72-hour external notification rule and the 24-hour internal employee reporting requirement.
+
+================================================================================
+
+TOPIC: data minimisation on personal devices
+GAP FOUND: Yes
+
+DETAILS:
+Section 3 of the REGULATION mandates that "only the minimum necessary corporate data is stored or cached on personal devices," explicitly prohibits "full offline copies of sensitive databases or bulk personal data exports" without documented business justification and extra encryption, and requires data removal requests to be "honoured within 7 business days." In contrast, the COMPANY POLICY contains no provisions governing data minimisation, restrictions on bulk data exports, or procedures/timelines for removing corporate data from personal devices. This leaves the company non-compliant with all data minimisation controls required under Section 3 of the regulation.
+
+================================================================================
+
+TOPIC: employee right to disconnect corporate access
+GAP FOUND: Yes
+
+DETAILS: Under Section 5 of the Regulation ("Right to Disconnect Corporate Access"), "employees must be permitted to request removal of corporate data and access profiles from their personal devices at any time, without being required to provide justification," and such requests "must be honoured within 7 business days." Conversely, the Company Policy addresses only company-initiated disconnections, stating "the company reserves the right to disconnect devices or disable services without notification" and listing remote wipe conditions such as employment termination or security threats. The policy contains a gap because it entirely fails to grant employees the right to initiate disconnection at will or specify the required 7-business-day fulfillment deadline.
+
+================================================================================
+
